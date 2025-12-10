@@ -1,0 +1,109 @@
+country,category,criterion,subcriterion,value,unit,direction,year,source
+Portugal,Market Opportunity and Dynamics,Market price volatility,volatility,45.2,€/MWh std,higher_is_better,2024.0,OMIE market data
+Portugal,Market Opportunity and Dynamics,Presence of multi-market structure,multi_market,7.5,score,higher_is_better,2024.0,Internal analysis
+Portugal,Market Opportunity and Dynamics,Market size,market_size,320.0,MW,higher_is_better,2024.0,ENTSO-E
+Portugal,Market Opportunity and Dynamics,Revenue stacking potential,revenue_stacking,6.8,score,higher_is_better,2024.0,Market research
+Portugal,Market Opportunity and Dynamics,Market maturity,market_maturity,7.2,score,higher_is_better,2024.0,Industry survey
+Portugal,Market Opportunity and Dynamics,Market saturation,market_saturation,35.0,%,lower_is_better,2024.0,Grid operator data
+Portugal,Market Opportunity and Dynamics,Cross-border exchange / trading,cross_border,8.1,score,higher_is_better,2024.0,ENTSO-E
+Portugal,Market Opportunity and Dynamics,Market trends and forecasts,market_trends,8.5,score,higher_is_better,2024.0,IEA projections
+Portugal,Regulatory and Policy Environment,Market access,market_access,8.2,score,higher_is_better,2024.0,Regulatory review
+Portugal,Regulatory and Policy Environment,Regulation schemes,regulation,7.8,score,higher_is_better,2024.0,Legal analysis
+Portugal,Regulatory and Policy Environment,Incentives,incentives,7.5,score,higher_is_better,2024.0,Policy database
+Portugal,Regulatory and Policy Environment,Regulatory stability,regulatory_stability,8.0,score,higher_is_better,2024.0,Policy tracking
+Portugal,Grid Access and Infrastructure,Grid connection,grid_connection,7.0,score,higher_is_better,2024.0,TSO consultation
+Portugal,Grid Access and Infrastructure,Grid infrastructure quality,grid_quality,7.5,score,higher_is_better,2024.0,ENTSO-E TYNDP
+Portugal,Grid Access and Infrastructure,Grid stability,grid_stability,7.8,score,higher_is_better,2024.0,System operator
+Portugal,Grid Access and Infrastructure,Grid congestion,grid_congestion,4.2,score,lower_is_better,2024.0,Congestion reports
+Portugal,Grid Access and Infrastructure,Diversity of the grid,grid_diversity,8.0,score,higher_is_better,2024.0,Energy mix data
+Portugal,Grid Access and Infrastructure,Share of renewables,renewables_share,65.0,%,higher_is_better,2024.0,National statistics
+Portugal,Grid Access and Infrastructure,Curtailment rates of renewables,curtailment_rates,8.5,%,higher_is_better,2024.0,REN data
+Portugal,Grid Access and Infrastructure,Co-location opportunities,colocation,7.2,score,higher_is_better,2024.0,Site analysis
+Portugal,Economic and Financial Environment,CAPEX and OPEX,capex_opex,380.0,€/kWh,lower_is_better,2024.0,Market prices
+Portugal,Economic and Financial Environment,Economic environment,economic_env,7.0,score,higher_is_better,2024.0,Economic indicators
+Portugal,Economic and Financial Environment,Financing environment,financing_env,7.5,score,higher_is_better,2024.0,Financial market analysis
+Portugal,Economic and Financial Environment,Market trends and forecasts (cost),cost_trends,6.5,score,lower_is_better,2024.0,Cost projections
+Portugal,Competitive and Strategic Landscape,Competition,competition,6.0,score,lower_is_better,2024.0,Competitive analysis
+Portugal,Competitive and Strategic Landscape,Revenue transparency,revenue_transparency,7.8,score,higher_is_better,2024.0,Market data availability
+Portugal,Competitive and Strategic Landscape,Business ecosystem and partnerships,ecosystem,7.5,score,higher_is_better,2024.0,Partnership mapping
+Greece,Market Opportunity and Dynamics,Market price volatility,volatility,52.8,€/MWh std,higher_is_better,2024.0,HENEX data
+Greece,Market Opportunity and Dynamics,Presence of multi-market structure,multi_market,6.5,score,higher_is_better,2024.0,Internal analysis
+Greece,Market Opportunity and Dynamics,Market size,market_size,180.0,MW,higher_is_better,2024.0,ENTSO-E
+Greece,Market Opportunity and Dynamics,Revenue stacking potential,revenue_stacking,7.2,score,higher_is_better,2024.0,Market research
+Greece,Market Opportunity and Dynamics,Market maturity,market_maturity,6.0,score,higher_is_better,2024.0,Industry survey
+Greece,Market Opportunity and Dynamics,Market saturation,market_saturation,25.0,%,lower_is_better,2024.0,Grid operator data
+Greece,Market Opportunity and Dynamics,Cross-border exchange / trading,cross_border,6.8,score,higher_is_better,2024.0,ENTSO-E
+Greece,Market Opportunity and Dynamics,Market trends and forecasts,market_trends,9.0,score,higher_is_better,2024.0,IEA projections
+Greece,Regulatory and Policy Environment,Market access,market_access,7.0,score,higher_is_better,2024.0,Regulatory review
+Greece,Regulatory and Policy Environment,Regulation schemes,regulation,6.5,score,higher_is_better,2024.0,Legal analysis
+Greece,Regulatory and Policy Environment,Incentives,incentives,8.2,score,higher_is_better,2024.0,Policy database
+Greece,Regulatory and Policy Environment,Regulatory stability,regulatory_stability,6.0,score,higher_is_better,2024.0,Policy tracking
+Greece,Grid Access and Infrastructure,Grid connection,grid_connection,6.5,score,higher_is_better,2024.0,TSO consultation
+Greece,Grid Access and Infrastructure,Grid infrastructure quality,grid_quality,6.0,score,higher_is_better,2024.0,ENTSO-E TYNDP
+Greece,Grid Access and Infrastructure,Grid stability,grid_stability,6.5,score,higher_is_better,2024.0,System operator
+Greece,Grid Access and Infrastructure,Grid congestion,grid_congestion,6.5,score,lower_is_better,2024.0,Congestion reports
+Greece,Grid Access and Infrastructure,Diversity of the grid,grid_diversity,7.5,score,higher_is_better,2024.0,Energy mix data
+Greece,Grid Access and Infrastructure,Share of renewables,renewables_share,55.0,%,higher_is_better,2024.0,National statistics
+Greece,Grid Access and Infrastructure,Curtailment rates of renewables,curtailment_rates,12.0,%,higher_is_better,2024.0,IPTO data
+Greece,Grid Access and Infrastructure,Co-location opportunities,colocation,8.5,score,higher_is_better,2024.0,Site analysis
+Greece,Economic and Financial Environment,CAPEX and OPEX,capex_opex,420.0,€/kWh,lower_is_better,2024.0,Market prices
+Greece,Economic and Financial Environment,Economic environment,economic_env,6.0,score,higher_is_better,2024.0,Economic indicators
+Greece,Economic and Financial Environment,Financing environment,financing_env,6.5,score,higher_is_better,2024.0,Financial market analysis
+Greece,Economic and Financial Environment,Market trends and forecasts (cost),cost_trends,7.0,score,lower_is_better,2024.0,Cost projections
+Greece,Competitive and Strategic Landscape,Competition,competition,4.5,score,lower_is_better,2024.0,Competitive analysis
+Greece,Competitive and Strategic Landscape,Revenue transparency,revenue_transparency,6.5,score,higher_is_better,2024.0,Market data availability
+Greece,Competitive and Strategic Landscape,Business ecosystem and partnerships,ecosystem,6.8,score,higher_is_better,2024.0,Partnership mapping
+Finland,Market Opportunity and Dynamics,Market price volatility,volatility,38.54999999999999,€/MWh std,higher_is_better,2024.0,Nord Pool data
+Finland,Market Opportunity and Dynamics,Presence of multi-market structure,multi_market,8.5,score,higher_is_better,2024.0,Internal analysis
+Finland,Market Opportunity and Dynamics,Market size,market_size,450.0,MW,higher_is_better,2024.0,ENTSO-E
+Finland,Market Opportunity and Dynamics,Revenue stacking potential,revenue_stacking,8.0,score,higher_is_better,2024.0,Market research
+Finland,Market Opportunity and Dynamics,Market maturity,market_maturity,8.5,score,higher_is_better,2024.0,Industry survey
+Finland,Market Opportunity and Dynamics,Market saturation,market_saturation,55.0,%,lower_is_better,2024.0,Grid operator data
+Finland,Market Opportunity and Dynamics,Cross-border exchange / trading,cross_border,9.2,score,higher_is_better,2024.0,ENTSO-E
+Finland,Market Opportunity and Dynamics,Market trends and forecasts,market_trends,7.8,score,higher_is_better,2024.0,IEA projections
+Finland,Regulatory and Policy Environment,Market access,market_access,9.0,score,higher_is_better,2024.0,Regulatory review
+Finland,Regulatory and Policy Environment,Regulation schemes,regulation,8.8,score,higher_is_better,2024.0,Legal analysis
+Finland,Regulatory and Policy Environment,Incentives,incentives,6.5,score,higher_is_better,2024.0,Policy database
+Finland,Regulatory and Policy Environment,Regulatory stability,regulatory_stability,9.5,score,higher_is_better,2024.0,Policy tracking
+Finland,Grid Access and Infrastructure,Grid connection,grid_connection,8.5,score,higher_is_better,2024.0,TSO consultation
+Finland,Grid Access and Infrastructure,Grid infrastructure quality,grid_quality,9.0,score,higher_is_better,2024.0,ENTSO-E TYNDP
+Finland,Grid Access and Infrastructure,Grid stability,grid_stability,9.2,score,higher_is_better,2024.0,System operator
+Finland,Grid Access and Infrastructure,Grid congestion,grid_congestion,2.5,score,lower_is_better,2024.0,Congestion reports
+Finland,Grid Access and Infrastructure,Diversity of the grid,grid_diversity,7.0,score,higher_is_better,2024.0,Energy mix data
+Finland,Grid Access and Infrastructure,Share of renewables,renewables_share,48.0,%,higher_is_better,2024.0,National statistics
+Finland,Grid Access and Infrastructure,Curtailment rates of renewables,curtailment_rates,3.5,%,higher_is_better,2024.0,Fingrid data
+Finland,Grid Access and Infrastructure,Co-location opportunities,colocation,6.0,score,higher_is_better,2024.0,Site analysis
+Finland,Economic and Financial Environment,CAPEX and OPEX,capex_opex,450.0,€/kWh,lower_is_better,2024.0,Market prices
+Finland,Economic and Financial Environment,Economic environment,economic_env,8.5,score,higher_is_better,2024.0,Economic indicators
+Finland,Economic and Financial Environment,Financing environment,financing_env,9.0,score,higher_is_better,2024.0,Financial market analysis
+Finland,Economic and Financial Environment,Market trends and forecasts (cost),cost_trends,5.5,score,lower_is_better,2024.0,Cost projections
+Finland,Competitive and Strategic Landscape,Competition,competition,7.5,score,lower_is_better,2024.0,Competitive analysis
+Finland,Competitive and Strategic Landscape,Revenue transparency,revenue_transparency,9.0,score,higher_is_better,2024.0,Market data availability
+Finland,Competitive and Strategic Landscape,Business ecosystem and partnerships,ecosystem,8.5,score,higher_is_better,2024.0,Partnership mapping
+Bulgaria,Market Opportunity and Dynamics,Market price volatility,volatility,10.1,€/MWh std,higher_is_better,,
+Bulgaria,Market Opportunity and Dynamics,Presence of multi-market structure,multi_market,2.0,score,higher_is_better,,
+Bulgaria,Market Opportunity and Dynamics,Market size,market_size,33.0,MW,higher_is_better,,
+Bulgaria,Market Opportunity and Dynamics,Revenue stacking potential,revenue_stacking,33.0,score,higher_is_better,,
+Bulgaria,Market Opportunity and Dynamics,Market maturity,market_maturity,0.23,score,higher_is_better,,
+Bulgaria,Market Opportunity and Dynamics,Market saturation,market_saturation,2.1,%,lower_is_better,,
+Bulgaria,Market Opportunity and Dynamics,Cross-border exchange / trading,cross_border,22.0,score,higher_is_better,,
+Bulgaria,Market Opportunity and Dynamics,Market trends and forecasts,market_trends,32.0,score,higher_is_better,,
+Bulgaria,Regulatory and Policy Environment,Market access,market_access,33.0,score,higher_is_better,,
+Bulgaria,Regulatory and Policy Environment,Regulation schemes,regulation,2.3,score,higher_is_better,,
+Bulgaria,Regulatory and Policy Environment,Incentives,incentives,3.0,score,higher_is_better,,
+Bulgaria,Regulatory and Policy Environment,Regulatory stability,regulatory_stability,3.0,score,higher_is_better,,
+Bulgaria,Grid Access and Infrastructure,Grid connection,grid_connection,0.33,score,higher_is_better,,
+Bulgaria,Grid Access and Infrastructure,Grid infrastructure quality,grid_quality,30.0,score,higher_is_better,,
+Bulgaria,Grid Access and Infrastructure,Grid stability,grid_stability,42.2,score,higher_is_better,,
+Bulgaria,Grid Access and Infrastructure,Grid congestion,grid_congestion,33.0,score,lower_is_better,,
+Bulgaria,Grid Access and Infrastructure,Diversity of the grid,grid_diversity,3.0,score,higher_is_better,,
+Bulgaria,Grid Access and Infrastructure,Share of renewables,renewables_share,0.0,%,higher_is_better,,
+Bulgaria,Grid Access and Infrastructure,Curtailment rates of renewables,curtailment_rates,0.0,%,higher_is_better,,
+Bulgaria,Grid Access and Infrastructure,Co-location opportunities,colocation,0.0,score,higher_is_better,,
+Bulgaria,Economic and Financial Environment,CAPEX and OPEX,capex_opex,450.0,€/kWh,lower_is_better,,
+Bulgaria,Economic and Financial Environment,Economic environment,economic_env,3.3,score,higher_is_better,,
+Bulgaria,Economic and Financial Environment,Financing environment,financing_env,33.0,score,higher_is_better,,
+Bulgaria,Economic and Financial Environment,Market trends and forecasts (cost),cost_trends,33.0,score,lower_is_better,,
+Bulgaria,Competitive and Strategic Landscape,Competition,competition,0.44,score,lower_is_better,,
+Bulgaria,Competitive and Strategic Landscape,Revenue transparency,revenue_transparency,66.0,score,higher_is_better,,
+Bulgaria,Competitive and Strategic Landscape,Business ecosystem and partnerships,ecosystem,7.0,score,higher_is_better,,

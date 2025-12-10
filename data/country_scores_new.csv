@@ -1,0 +1,101 @@
+country,category,criterion,subcriterion,value,normalized_value,score,weight,unit
+Greece,Market opportunity and dynamics,Market price volatility,marketPriceVolatility,48.3,0.49,13,26,%
+Greece,Market opportunity and dynamics,Market size,marketSize,57.5,0,0,12,TWh
+Greece,Market opportunity and dynamics,Revenue stacking uplift,revenueStackingUplift,0.53,0.59,14,24,ratio
+Greece,Market opportunity and dynamics,Market trends and forecasts,marketTrendsAndForecasts,4.352,1,22,22,GW
+Greece,Market opportunity and dynamics,Flexibility needs,flexibilityNeeds,22.4,0.68,10.88,16,GW
+Greece,Regulatory and policy environment,Multi-market accessibility,multiMarketAccessibility,0.82,,32.80,40,score
+Greece,Regulatory and policy environment,Regulation schemes,regulationSchemes,1,,35,35,score
+Greece,Regulatory and policy environment,Regulatory stability,regulatoryStability,0.5,,12.50,25,score
+Greece,Grid access and infrastructure,Grid connection lead time,gridConnectionLeadTime,14 months,0,0,12,months
+Greece,Grid access and infrastructure,Grid reliability – SAIDI,gridReliabilitySaidi,132 min/customer,1,8,8,min/customer
+Greece,Grid access and infrastructure,Grid reliability – SAIFI,gridReliabilitySaifi,1.7 interruptions/customer,0.0625,0.50,8,interruptions
+Greece,Grid access and infrastructure,Grid stability,gridStability,14671,1,10,10,MWh
+Greece,Grid access and infrastructure,Grid congestion – Affected periods,gridCongestionAffected,High congestion. Not quantified,0.9,8.10,9,%
+Greece,Grid access and infrastructure,Grid congestion – Redispatch costs,gridCongestionRedispatch,Moderate to high costs. Not quantified,0.7,6.30,9,€
+Greece,Grid access and infrastructure,Renewable penetration – Solar,renewablePenetrationSolar,n/a,,,11,%
+Greece,Grid access and infrastructure,Renewable penetration – Wind,renewablePenetrationWind,n/a,,,11,%
+Greece,Grid access and infrastructure,Renewable penetration – Solar wind and other renewables,renewablePenetrationCombined,10.90 %,0.448,4.93,22,%
+Greece,Grid access and infrastructure,Curtailment rates,curtailmentRates,3.16 %,1,22.00,22,%
+Greece,Economic and financial environment,Incentives,incentives,200000 or 33.3 %,0.66,26.4,40,€ or %
+Greece,Economic and financial environment,BESS expenditures,bessExpenditures,300000,0.67,6.7,10,€
+Greece,Economic and financial environment,BESS financing environment,bessFinancingEnvironment,4,0.8,24,30,score
+Greece,Economic and financial environment,Bankability assessment,bankabilityAssessment,5,1,20,20,score
+Greece,Competitive and strategic landscape,Storage competition,storageCompetition,0.09868,0.0430,0.86,20,GW/GW
+Greece,Competitive and strategic landscape,Trading competition,tradingCompetition,0.028,0.8630,30.21,35,HHI
+Greece,Competitive and strategic landscape,Business ecosystem and partnerships,businessEcosystemPartners,3.8,0.1538,69.2,45,score
+Finland,Market opportunity and dynamics,Market price volatility,marketPriceVolatility,105.2,1,26,26,%
+Finland,Market opportunity and dynamics,Market size,marketSize,360.3,0.77,9.24,12,TWh
+Finland,Market opportunity and dynamics,Revenue stacking uplift,revenueStackingUplift,0.599,0.66,16,24,ratio
+Finland,Market opportunity and dynamics,Market trends and forecasts,marketTrendsAndForecasts,2,0.23,5.06,22,GW
+Finland,Market opportunity and dynamics,Flexibility needs,flexibilityNeeds,22.3,0.68,10.88,16,GW
+Finland,Regulatory and policy environment,Multi-market accessibility,multiMarketAccessibility,0.88,,35.2,40,score
+Finland,Regulatory and policy environment,Regulation schemes,regulationSchemes,0.5,,17.5,35,score
+Finland,Regulatory and policy environment,Regulatory stability,regulatoryStability,1,,25,25,score
+Finland,Grid access and infrastructure,Grid connection lead time,gridConnectionLeadTime,2 years,0.453,5.44,12,months
+Finland,Grid access and infrastructure,Grid reliability – SAIDI,gridReliabilitySaidi,78 min/customer,0.574,4.60,8,min/customer
+Finland,Grid access and infrastructure,Grid reliability – SAIFI,gridReliabilitySaifi,1.41 interruptions/year,0.002,0.02,8,interruptions
+Finland,Grid access and infrastructure,Grid stability,gridStability,2118,0,0,10,MWh
+Finland,Grid access and infrastructure,Grid congestion – Affected periods,gridCongestionAffected,Moderate. Not quantified,0.4,3.60,9,%
+Finland,Grid access and infrastructure,Grid congestion – Redispatch costs,gridCongestionRedispatch,900000 €,0.7,6.30,9,€
+Finland,Grid access and infrastructure,Renewable penetration – Solar,renewablePenetrationSolar,1.4 %,0,0,11,%
+Finland,Grid access and infrastructure,Renewable penetration – Wind,renewablePenetrationWind,23.7 %,0.814,8.96,11,%
+Finland,Grid access and infrastructure,Renewable penetration – Solar wind and other renewables,renewablePenetrationCombined,n/a,,,22,%
+Finland,Grid access and infrastructure,Curtailment rates,curtailmentRates,2.1 %,0.594,13.07,22,%
+Finland,Economic and financial environment,Incentives,incentives,20 %,0.4,16,40,€ or %
+Finland,Economic and financial environment,BESS expenditures,bessExpenditures,270000,0.69,6.9,10,€
+Finland,Economic and financial environment,BESS financing environment,bessFinancingEnvironment,5,1,30,30,score
+Finland,Economic and financial environment,Bankability assessment,bankabilityAssessment,4,0.8,16,20,score
+Finland,Competitive and strategic landscape,Storage competition,storageCompetition,2.2189,1,20,20,GW/GW
+Finland,Competitive and strategic landscape,Trading competition,tradingCompetition,0.0108,0.9741,34.09,35,HHI
+Finland,Competitive and strategic landscape,Business ecosystem and partnerships,businessEcosystemPartners,4.2,0.3077,13.85,45,score
+Bulgaria,Market opportunity and dynamics,Market price volatility,marketPriceVolatility,72.37,0.68,18,26,%
+Bulgaria,Market opportunity and dynamics,Market size,marketSize,466.15,1,12,12,TWh
+Bulgaria,Market opportunity and dynamics,Revenue stacking uplift,revenueStackingUplift,0.65,0.72,17,24,ratio
+Bulgaria,Market opportunity and dynamics,Market trends and forecasts,marketTrendsAndForecasts,1.3,0,0,22,GW
+Bulgaria,Market opportunity and dynamics,Flexibility needs,flexibilityNeeds,7.5,0,0,16,GW
+Bulgaria,Regulatory and policy environment,Multi-market accessibility,multiMarketAccessibility,0.79,,31.6,40,score
+Bulgaria,Regulatory and policy environment,Regulation schemes,regulationSchemes,0.25,,8.75,35,score
+Bulgaria,Regulatory and policy environment,Regulatory stability,regulatoryStability,0.67,,16.75,25,score
+Bulgaria,Grid access and infrastructure,Grid connection lead time,gridConnectionLeadTime,2 - 3 years,1,12,12,months
+Bulgaria,Grid access and infrastructure,Grid reliability – SAIDI,gridReliabilitySaidi,5 min/customer,0,0,8,min/customer
+Bulgaria,Grid access and infrastructure,Grid reliability – SAIFI,gridReliabilitySaifi,6.2 interruptions/year,1,8,8,interruptions
+Bulgaria,Grid access and infrastructure,Grid stability,gridStability,14671,1,10,10,MWh
+Bulgaria,Grid access and infrastructure,Grid congestion – Affected periods,gridCongestionAffected,Moderate to high. Not quantified,0.5,4.50,9,%
+Bulgaria,Grid access and infrastructure,Grid congestion – Redispatch costs,gridCongestionRedispatch,0 million €,0,0,9,€
+Bulgaria,Grid access and infrastructure,Renewable penetration – Solar,renewablePenetrationSolar,8.7 %,0.584,6.42,11,%
+Bulgaria,Grid access and infrastructure,Renewable penetration – Wind,renewablePenetrationWind,3.9 %,0,0,11,%
+Bulgaria,Grid access and infrastructure,Renewable penetration – Solar wind and other renewables,renewablePenetrationCombined,n/a,,,22,%
+Bulgaria,Grid access and infrastructure,Curtailment rates,curtailmentRates,Moderate to high. Not quantified,0.4,8.80,22,%
+Bulgaria,Economic and financial environment,Incentives,incentives,50 %,1,40,40,€ or %
+Bulgaria,Economic and financial environment,BESS expenditures,bessExpenditures,500000,1,10,10,€
+Bulgaria,Economic and financial environment,BESS financing environment,bessFinancingEnvironment,3,0.6,18,30,score
+Bulgaria,Economic and financial environment,Bankability assessment,bankabilityAssessment,3,0.6,12,20,score
+Bulgaria,Competitive and strategic landscape,Storage competition,storageCompetition,0.5117,0.2294,4.59,20,GW/GW
+Bulgaria,Competitive and strategic landscape,Trading competition,tradingCompetition,0.0068,1,35,35,HHI
+Bulgaria,Competitive and strategic landscape,Business ecosystem and partnerships,businessEcosystemPartners,6,1,45,45,score
+Portugal,Market opportunity and dynamics,Market price volatility,marketPriceVolatility,33.86,0.35,9.1,26,%
+Portugal,Market opportunity and dynamics,Market size,marketSize,57.5,0.12,1.44,12,TWh
+Portugal,Market opportunity and dynamics,Revenue stacking uplift,revenueStackingUplift,0.9,1,24,24,ratio
+Portugal,Market opportunity and dynamics,Market trends and forecasts,marketTrendsAndForecasts,1.8,0.16,3.52,22,GW
+Portugal,Market opportunity and dynamics,Flexibility needs,flexibilityNeeds,29.4,1,16,16,GW
+Portugal,Regulatory and policy environment,Multi-market accessibility,multiMarketAccessibility,0.82,,32.8,40,score
+Portugal,Regulatory and policy environment,Regulation schemes,regulationSchemes,0.67,,23.45,35,score
+Portugal,Regulatory and policy environment,Regulatory stability,regulatoryStability,0.8,,20,25,score
+Portugal,Grid access and infrastructure,Grid connection lead time,gridConnectionLeadTime,2 - 3 years,1,12,12,months
+Portugal,Grid access and infrastructure,Grid reliability – SAIDI,gridReliabilitySaidi,63 min/customer,0.456,3.65,8,min/customer
+Portugal,Grid access and infrastructure,Grid reliability – SAIFI,gridReliabilitySaifi,1.4 interruptions/year,0,0,8,interruptions
+Portugal,Grid access and infrastructure,Grid stability,gridStability,14671,1,10,10,MWh
+Portugal,Grid access and infrastructure,Grid congestion – Affected periods,gridCongestionAffected,5 %,0.7,6.30,9,%
+Portugal,Grid access and infrastructure,Grid congestion – Redispatch costs,gridCongestionRedispatch,>7500 €/MWh,0.7,6.30,9,€
+Portugal,Grid access and infrastructure,Renewable penetration – Solar,renewablePenetrationSolar,13.9 %,1,11,11,%
+Portugal,Grid access and infrastructure,Renewable penetration – Wind,renewablePenetrationWind,28.2 %,1,11,11,%
+Portugal,Grid access and infrastructure,Renewable penetration – Solar wind and other renewables,renewablePenetrationCombined,n/a,,,22,%
+Portugal,Grid access and infrastructure,Curtailment rates,curtailmentRates,0.545 %,0,0,22,%
+Portugal,Economic and financial environment,Incentives,incentives,20 %,0.4,16,40,€ or %
+Portugal,Economic and financial environment,BESS expenditures,bessExpenditures,0,0,0,10,€
+Portugal,Economic and financial environment,BESS financing environment,bessFinancingEnvironment,3,0.6,24,30,score
+Portugal,Economic and financial environment,Bankability assessment,bankabilityAssessment,3,0.6,18,20,score
+Portugal,Competitive and strategic landscape,Storage competition,storageCompetition,0.0034,0,0,20,GW/GW
+Portugal,Competitive and strategic landscape,Trading competition,tradingCompetition,0.1615,0,0,35,HHI
+Portugal,Competitive and strategic landscape,Business ecosystem and partnerships,businessEcosystemPartners,3.4,0,0,45,score
