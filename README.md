@@ -15,7 +15,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ### Run the Application
 
 ```bash
-./start_app_new.sh
+./start_app.sh
 ```
 
 The app opens at http://localhost:8501
@@ -75,8 +75,7 @@ criteria_market_analysis/
 ├── pyproject.toml         # Project configuration
 ├── uv.lock               # Dependency lockfile
 ├── .venv/                # Virtual environment (auto-created)
-├── start_app_new.sh      # Launch script (current version)
-├── start_app.sh          # Launch script (original version)
+├── start_app.sh          # Launch script (runs main_new.py)
 └── README.md             # This file
 ```
 
@@ -304,13 +303,13 @@ All totals match report data exactly
 ### Current Version (Recommended)
 
 - **File**: `app/main_new.py`
-- **Run**: `./start_app_new.sh`
+- **Run**: `./start_app.sh` or `uv run streamlit run app/main_new.py`
 - **Features**: Exact report data, pre-calculated scores, three-tab interface
 
 ### Original Version
 
 - **File**: `app/main.py`
-- **Run**: `./start_app.sh`
+- **Run**: `uv run streamlit run app/main.py`
 - **Features**: Flexible weights, dynamic normalization, data editing, CRUD operations
 
 Both versions coexist and work independently.
@@ -444,6 +443,6 @@ For questions or issues:
 ---
 
 **Current Version**: 2.0.0
-**Last Updated**: December 2024
+**Last Updated**: June 2026
 **Python**: >=3.9
 **Package Manager**: uv
